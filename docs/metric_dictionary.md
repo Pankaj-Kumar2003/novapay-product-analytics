@@ -1,4 +1,4 @@
-# PulsePay Metric Dictionary
+# NovaPay Metric Dictionary
 
 ## North Star Metric
 

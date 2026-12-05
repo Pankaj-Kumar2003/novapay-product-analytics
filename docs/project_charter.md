@@ -1,4 +1,4 @@
-# Project Charter — PulsePay
+# Project Charter — NovaPay
 
 ## Objective
 Build a realistic end-to-end Product Analytics portfolio project that demonstrates product sense, SQL, experimentation, statistics, Python, visualization, business communication, and technical execution.

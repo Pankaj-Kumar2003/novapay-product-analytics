@@ -1,4 +1,4 @@
-# PulsePay Product Analytics Case Study
+# NovaPay Product Analytics Case Study
 
 ## From Product Health to Product Decision
 
@@ -10,7 +10,7 @@
 
 ## Executive Summary
 
-PulsePay is a fictional digital payments product created as an end-to-end product analytics case study.
+NovaPay is a fictional digital payments product created as an end-to-end product analytics case study.
 
 The analysis examined the user lifecycle across:
 
@@ -75,7 +75,7 @@ Retention
 
 A failure at an early stage can reduce the number of users available to activate and eventually become retained customers.
 
-For PulsePay, the analytical objective was therefore not simply to report metrics.
+For NovaPay, the analytical objective was therefore not simply to report metrics.
 
 The objective was to understand:
 
@@ -213,7 +213,7 @@ However, the analysis can identify a useful behavioral signal for:
 
 ## Problem
 
-KYC is a critical stage in the PulsePay onboarding journey.
+KYC is a critical stage in the NovaPay onboarding journey.
 
 Users who cannot complete identity verification cannot progress normally toward downstream product usage.
 
@@ -711,7 +711,7 @@ The final question is:
 
 ## Synthetic Data
 
-PulsePay is fictional, and the dataset is synthetically generated for portfolio purposes.
+NovaPay is fictional, and the dataset is synthetically generated for portfolio purposes.
 
 ## Counterfactual Incident Estimate
 
@@ -750,7 +750,7 @@ Based on the complete analysis:
 
 # Conclusion
 
-The PulsePay project demonstrates an end-to-end product analytics workflow:
+The NovaPay project demonstrates an end-to-end product analytics workflow:
 
 ```text
 Measure product health

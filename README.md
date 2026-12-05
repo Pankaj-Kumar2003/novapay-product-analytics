@@ -1,4 +1,4 @@
-# PulsePay — End-to-End Product Analytics Case Study
+# NovaPay — End-to-End Product Analytics Case Study
 
 > A real-world product analytics portfolio project investigating user activation, retention, acquisition quality, a KYC conversion incident, and an A/B experiment for a fictional fintech payments product.
 
@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-PulsePay is a fictional digital payments product used to simulate the type of analytical problems faced by Product Analysts in consumer fintech.
+NovaPay is a fictional digital payments product used to simulate the type of analytical problems faced by Product Analysts in consumer fintech.
 
 The project analyzes the complete user journey:
 
@@ -29,7 +29,7 @@ The objective was not simply to build a dashboard. The project was designed to d
 
 ## Business Context
 
-PulsePay's product team wants to understand three major areas:
+NovaPay's product team wants to understand three major areas:
 
 ### 1. Activation and Retention
 
@@ -312,7 +312,7 @@ Statistical uncertainty and experiment integrity were included in the final deci
 ## Repository Structure
 
 ```text
-fintech-onboarding-kyc-analytics/
+novapay-product-analytics/
 │
 ├── data/
 │   ├── raw/
@@ -455,7 +455,7 @@ python python/analysis/export_final_results.py
 
 This project uses a **synthetic dataset generated specifically for portfolio and educational purposes**.
 
-PulsePay is a fictional product.
+NovaPay is a fictional product.
 
 The project does not contain real customer, financial, KYC, or personally identifiable information.
 

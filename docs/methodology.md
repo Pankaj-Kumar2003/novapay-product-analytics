@@ -1,8 +1,8 @@
-# PulsePay Analytical Methodology
+# NovaPay Analytical Methodology
 
 ## Purpose
 
-This document explains the analytical definitions, assumptions, statistical methods, and limitations used in the PulsePay Product Analytics project.
+This document explains the analytical definitions, assumptions, statistical methods, and limitations used in the NovaPay Product Analytics project.
 
 The goal is to make the analysis:
 
@@ -555,7 +555,7 @@ Guardrail Health
 Experiment Integrity
 ```
 
-For the PulsePay experiment:
+For the NovaPay experiment:
 
 - Primary metric moved positively
 - Result was not statistically significant
@@ -619,7 +619,7 @@ Raw Data
 
 The dataset is entirely synthetic.
 
-PulsePay is fictional.
+NovaPay is fictional.
 
 No real:
 

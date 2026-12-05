@@ -1,8 +1,8 @@
-# PulsePay Data Dictionary
+# NovaPay Data Dictionary
 
 ## Overview
 
-PulsePay uses a synthetic relational dataset representing a fictional digital payments product.
+NovaPay uses a synthetic relational dataset representing a fictional digital payments product.
 
 The dataset models the user lifecycle across:
 
@@ -431,7 +431,7 @@ Assigned Experiment Users
 
 The complete dataset is synthetic.
 
-PulsePay is a fictional product.
+NovaPay is a fictional product.
 
 No real:
 
